@@ -49,3 +49,7 @@ A math toolbox without numpy and scipy.
     * permutations - a uint. Default is 100 which means 100 times permutation test will be done to check whether the change point is really a chnage point.
 
 ## Utils
+
+## License
+
+See [MITNC-1.0](LICENSE) for the license and its scope. Previously distributed MIT versions retain their existing license grants.
